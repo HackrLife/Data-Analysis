@@ -110,8 +110,7 @@ By combining the raw datasets, this analysis calculates new metrics:
 
 ### Author
 
-**Dev Das**  
-Google
+**Dev Das**
 
 ---
 
