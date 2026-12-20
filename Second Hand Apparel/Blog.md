@@ -496,6 +496,6 @@ The winners won't be those who sell the most used clothes. They'll be those who 
 
 **About the Author**
 
-HackrLife is Head of SMB & Startup Marketing at Google Cloud APAC, with 20 years of experience across major tech companies including Google, Adobe, SAP, LinkedIn, and IBM. This analysis is part of the HackrLife Daily newsletter covering AI tools and growth marketing.
+This analysis is part of the HackrLife Daily newsletter covering AI tools and growth marketing.
 
 ---

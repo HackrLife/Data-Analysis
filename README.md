@@ -135,13 +135,17 @@ This work bridges two worlds:
 
 **Dev Das**
 
-I lead cloud GTM and Product Marketing for Google in JAPAC. Prior to this I have done simialr roles across , Adobe, SAP, LinkedIn, and IBM. Currently thinking of doing a doctoral research in AI governance while building data-driven content across marketing, football analytics, and market intelligence.
+I build data-driven content across marketing, football analytics and market intelligence, and I am preparing for doctoral research on AI and labour markets.
 
 - 📧 Newsletter: [HackrLife Daily](https://hackrlife.com) — AI tools and growth marketing
 - ⚽ Newsletter: [The Barça Weekly](https://barcafutbol.com) — Tactical football analysis
 - 🔗 LinkedIn: [Connect](https://linkedin.com/in/devdulal)
 
 ---
+
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Data comes from public sources credited in each analysis.
 
 ## License
 

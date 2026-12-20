@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 # ── paths ────────────────────────────────────────────────────────────────────
-HERE   = '/home/claude/barcafutbol-final'
+HERE   = os.path.dirname(os.path.abspath(__file__))
 OUT_NB = f'{HERE}/BarcaFutbol_Yamal_vs_Saka.ipynb'
 CSV    = f'{HERE}/data/barcafutbol_master.csv'
 
